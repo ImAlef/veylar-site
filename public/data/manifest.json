@@ -1,0 +1,506 @@
+{
+  "factions": [
+    {
+      "key": "fire",
+      "name": "آتش",
+      "en": "Fire",
+      "glow": "#ff5a3c",
+      "accent": "#ff8a4c",
+      "count": 10
+    },
+    {
+      "key": "blood",
+      "name": "خون",
+      "en": "Blood",
+      "glow": "#e11d48",
+      "accent": "#fb1d5a",
+      "count": 20
+    },
+    {
+      "key": "spirit",
+      "name": "روح",
+      "en": "Spirit",
+      "glow": "#38e1ff",
+      "accent": "#7ef0ff",
+      "count": 20
+    },
+    {
+      "key": "shadow",
+      "name": "سایه",
+      "en": "Shadow",
+      "glow": "#7c3aed",
+      "accent": "#a06bff",
+      "count": 20
+    },
+    {
+      "key": "corruption",
+      "name": "فساد",
+      "en": "Corruption",
+      "glow": "#22c55e",
+      "accent": "#4ade80",
+      "count": 10
+    },
+    {
+      "key": "death",
+      "name": "مرگ",
+      "en": "Death",
+      "glow": "#9ca3af",
+      "accent": "#cbd5e1",
+      "count": 20
+    }
+  ],
+  "cards": [
+    {
+      "key": "fire",
+      "images": [
+        {
+          "full": "cards/fire/fire-1.png",
+          "thumb": "cards/fire/thumb/fire-1.webp"
+        },
+        {
+          "full": "cards/fire/fire-2.png",
+          "thumb": "cards/fire/thumb/fire-2.webp"
+        },
+        {
+          "full": "cards/fire/fire-3.png",
+          "thumb": "cards/fire/thumb/fire-3.webp"
+        },
+        {
+          "full": "cards/fire/fire-4.png",
+          "thumb": "cards/fire/thumb/fire-4.webp"
+        },
+        {
+          "full": "cards/fire/fire-5.png",
+          "thumb": "cards/fire/thumb/fire-5.webp"
+        },
+        {
+          "full": "cards/fire/fire-6.png",
+          "thumb": "cards/fire/thumb/fire-6.webp"
+        },
+        {
+          "full": "cards/fire/fire-7.png",
+          "thumb": "cards/fire/thumb/fire-7.webp"
+        },
+        {
+          "full": "cards/fire/fire-8.png",
+          "thumb": "cards/fire/thumb/fire-8.webp"
+        },
+        {
+          "full": "cards/fire/fire-9.png",
+          "thumb": "cards/fire/thumb/fire-9.webp"
+        },
+        {
+          "full": "cards/fire/fire-10.png",
+          "thumb": "cards/fire/thumb/fire-10.webp"
+        }
+      ]
+    },
+    {
+      "key": "blood",
+      "images": [
+        {
+          "full": "cards/blood/blood-11.png",
+          "thumb": "cards/blood/thumb/blood-11.webp"
+        },
+        {
+          "full": "cards/blood/blood-12.png",
+          "thumb": "cards/blood/thumb/blood-12.webp"
+        },
+        {
+          "full": "cards/blood/blood-13.png",
+          "thumb": "cards/blood/thumb/blood-13.webp"
+        },
+        {
+          "full": "cards/blood/blood-14.png",
+          "thumb": "cards/blood/thumb/blood-14.webp"
+        },
+        {
+          "full": "cards/blood/blood-15.png",
+          "thumb": "cards/blood/thumb/blood-15.webp"
+        },
+        {
+          "full": "cards/blood/blood-16.png",
+          "thumb": "cards/blood/thumb/blood-16.webp"
+        },
+        {
+          "full": "cards/blood/blood-17.png",
+          "thumb": "cards/blood/thumb/blood-17.webp"
+        },
+        {
+          "full": "cards/blood/blood-18.png",
+          "thumb": "cards/blood/thumb/blood-18.webp"
+        },
+        {
+          "full": "cards/blood/blood-19.png",
+          "thumb": "cards/blood/thumb/blood-19.webp"
+        },
+        {
+          "full": "cards/blood/blood-20.png",
+          "thumb": "cards/blood/thumb/blood-20.webp"
+        },
+        {
+          "full": "cards/blood/blood-21.png",
+          "thumb": "cards/blood/thumb/blood-21.webp"
+        },
+        {
+          "full": "cards/blood/blood-22.png",
+          "thumb": "cards/blood/thumb/blood-22.webp"
+        },
+        {
+          "full": "cards/blood/blood-23.png",
+          "thumb": "cards/blood/thumb/blood-23.webp"
+        },
+        {
+          "full": "cards/blood/blood-24.png",
+          "thumb": "cards/blood/thumb/blood-24.webp"
+        },
+        {
+          "full": "cards/blood/blood-25.png",
+          "thumb": "cards/blood/thumb/blood-25.webp"
+        },
+        {
+          "full": "cards/blood/blood-26.png",
+          "thumb": "cards/blood/thumb/blood-26.webp"
+        },
+        {
+          "full": "cards/blood/blood-27.png",
+          "thumb": "cards/blood/thumb/blood-27.webp"
+        },
+        {
+          "full": "cards/blood/blood-28.png",
+          "thumb": "cards/blood/thumb/blood-28.webp"
+        },
+        {
+          "full": "cards/blood/blood-29.png",
+          "thumb": "cards/blood/thumb/blood-29.webp"
+        },
+        {
+          "full": "cards/blood/blood-30.png",
+          "thumb": "cards/blood/thumb/blood-30.webp"
+        }
+      ]
+    },
+    {
+      "key": "spirit",
+      "images": [
+        {
+          "full": "cards/spirit/spirit-31.png",
+          "thumb": "cards/spirit/thumb/spirit-31.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-32.png",
+          "thumb": "cards/spirit/thumb/spirit-32.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-33.png",
+          "thumb": "cards/spirit/thumb/spirit-33.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-34.png",
+          "thumb": "cards/spirit/thumb/spirit-34.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-35.png",
+          "thumb": "cards/spirit/thumb/spirit-35.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-36.png",
+          "thumb": "cards/spirit/thumb/spirit-36.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-37.png",
+          "thumb": "cards/spirit/thumb/spirit-37.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-38.png",
+          "thumb": "cards/spirit/thumb/spirit-38.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-39.png",
+          "thumb": "cards/spirit/thumb/spirit-39.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-40.png",
+          "thumb": "cards/spirit/thumb/spirit-40.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-41.png",
+          "thumb": "cards/spirit/thumb/spirit-41.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-42.png",
+          "thumb": "cards/spirit/thumb/spirit-42.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-43.png",
+          "thumb": "cards/spirit/thumb/spirit-43.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-44.png",
+          "thumb": "cards/spirit/thumb/spirit-44.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-45.png",
+          "thumb": "cards/spirit/thumb/spirit-45.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-46.png",
+          "thumb": "cards/spirit/thumb/spirit-46.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-47.png",
+          "thumb": "cards/spirit/thumb/spirit-47.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-48.png",
+          "thumb": "cards/spirit/thumb/spirit-48.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-49.png",
+          "thumb": "cards/spirit/thumb/spirit-49.webp"
+        },
+        {
+          "full": "cards/spirit/spirit-50.png",
+          "thumb": "cards/spirit/thumb/spirit-50.webp"
+        }
+      ]
+    },
+    {
+      "key": "shadow",
+      "images": [
+        {
+          "full": "cards/shadow/shadow-51.png",
+          "thumb": "cards/shadow/thumb/shadow-51.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-52.png",
+          "thumb": "cards/shadow/thumb/shadow-52.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-53.png",
+          "thumb": "cards/shadow/thumb/shadow-53.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-54.png",
+          "thumb": "cards/shadow/thumb/shadow-54.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-55.png",
+          "thumb": "cards/shadow/thumb/shadow-55.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-56.png",
+          "thumb": "cards/shadow/thumb/shadow-56.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-57.png",
+          "thumb": "cards/shadow/thumb/shadow-57.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-58.png",
+          "thumb": "cards/shadow/thumb/shadow-58.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-59.png",
+          "thumb": "cards/shadow/thumb/shadow-59.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-60.png",
+          "thumb": "cards/shadow/thumb/shadow-60.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-61.png",
+          "thumb": "cards/shadow/thumb/shadow-61.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-62.png",
+          "thumb": "cards/shadow/thumb/shadow-62.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-63.png",
+          "thumb": "cards/shadow/thumb/shadow-63.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-64.png",
+          "thumb": "cards/shadow/thumb/shadow-64.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-65.png",
+          "thumb": "cards/shadow/thumb/shadow-65.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-66.png",
+          "thumb": "cards/shadow/thumb/shadow-66.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-67.png",
+          "thumb": "cards/shadow/thumb/shadow-67.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-68.png",
+          "thumb": "cards/shadow/thumb/shadow-68.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-69.png",
+          "thumb": "cards/shadow/thumb/shadow-69.webp"
+        },
+        {
+          "full": "cards/shadow/shadow-70.png",
+          "thumb": "cards/shadow/thumb/shadow-70.webp"
+        }
+      ]
+    },
+    {
+      "key": "corruption",
+      "images": [
+        {
+          "full": "cards/corruption/corruption-71.png",
+          "thumb": "cards/corruption/thumb/corruption-71.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-72.png",
+          "thumb": "cards/corruption/thumb/corruption-72.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-73.png",
+          "thumb": "cards/corruption/thumb/corruption-73.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-74.png",
+          "thumb": "cards/corruption/thumb/corruption-74.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-75.png",
+          "thumb": "cards/corruption/thumb/corruption-75.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-76.png",
+          "thumb": "cards/corruption/thumb/corruption-76.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-77.png",
+          "thumb": "cards/corruption/thumb/corruption-77.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-78.png",
+          "thumb": "cards/corruption/thumb/corruption-78.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-79.png",
+          "thumb": "cards/corruption/thumb/corruption-79.webp"
+        },
+        {
+          "full": "cards/corruption/corruption-80.png",
+          "thumb": "cards/corruption/thumb/corruption-80.webp"
+        }
+      ]
+    },
+    {
+      "key": "death",
+      "images": [
+        {
+          "full": "cards/death/death-81.png",
+          "thumb": "cards/death/thumb/death-81.webp"
+        },
+        {
+          "full": "cards/death/death-82.png",
+          "thumb": "cards/death/thumb/death-82.webp"
+        },
+        {
+          "full": "cards/death/death-83.png",
+          "thumb": "cards/death/thumb/death-83.webp"
+        },
+        {
+          "full": "cards/death/death-84.png",
+          "thumb": "cards/death/thumb/death-84.webp"
+        },
+        {
+          "full": "cards/death/death-85.png",
+          "thumb": "cards/death/thumb/death-85.webp"
+        },
+        {
+          "full": "cards/death/death-86.png",
+          "thumb": "cards/death/thumb/death-86.webp"
+        },
+        {
+          "full": "cards/death/death-87.png",
+          "thumb": "cards/death/thumb/death-87.webp"
+        },
+        {
+          "full": "cards/death/death-88.png",
+          "thumb": "cards/death/thumb/death-88.webp"
+        },
+        {
+          "full": "cards/death/death-89.png",
+          "thumb": "cards/death/thumb/death-89.webp"
+        },
+        {
+          "full": "cards/death/death-90.png",
+          "thumb": "cards/death/thumb/death-90.webp"
+        },
+        {
+          "full": "cards/death/death-91.png",
+          "thumb": "cards/death/thumb/death-91.webp"
+        },
+        {
+          "full": "cards/death/death-92.png",
+          "thumb": "cards/death/thumb/death-92.webp"
+        },
+        {
+          "full": "cards/death/death-93.png",
+          "thumb": "cards/death/thumb/death-93.webp"
+        },
+        {
+          "full": "cards/death/death-94.png",
+          "thumb": "cards/death/thumb/death-94.webp"
+        },
+        {
+          "full": "cards/death/death-95.png",
+          "thumb": "cards/death/thumb/death-95.webp"
+        },
+        {
+          "full": "cards/death/death-96.png",
+          "thumb": "cards/death/thumb/death-96.webp"
+        },
+        {
+          "full": "cards/death/death-97.png",
+          "thumb": "cards/death/thumb/death-97.webp"
+        },
+        {
+          "full": "cards/death/death-98.png",
+          "thumb": "cards/death/thumb/death-98.webp"
+        },
+        {
+          "full": "cards/death/death-99.png",
+          "thumb": "cards/death/thumb/death-99.webp"
+        },
+        {
+          "full": "cards/death/death-100.png",
+          "thumb": "cards/death/thumb/death-100.webp"
+        }
+      ]
+    }
+  ],
+  "backs": [
+    "cards/back/back-1.png",
+    "cards/back/back-2.png",
+    "cards/back/back-3.png",
+    "cards/back/back-4.png",
+    "cards/back/back-5.png",
+    "cards/back/back-6.png",
+    "cards/back/back-7.png",
+    "cards/back/back-8.png",
+    "cards/back/back-9.png",
+    "cards/back/back-10.png",
+    "cards/back/back-11.png",
+    "cards/back/back-12.png"
+  ],
+  "game": [
+    "game/game-1.webp",
+    "game/game-2.webp",
+    "game/game-3.webp",
+    "game/game-4.webp",
+    "game/game-5.webp",
+    "game/game-6.webp"
+  ]
+}
